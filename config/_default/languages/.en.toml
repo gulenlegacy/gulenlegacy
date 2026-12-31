@@ -171,7 +171,7 @@ Through programs that emphasize accountability, transparency, and ethical leader
   weight = 3
   [[menus.main]]
   name = "Transparency Index"
-  url = "https://transparency.gulenlegacy.org"
+  url = "https://transparency.gulenlegacy.org?lang=tr"
   weight = 4
   [[menus.main]]
   name = "Documents"
