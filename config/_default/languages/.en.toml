@@ -11,6 +11,7 @@ contentDir = "content/en"
 [params]
   subtitle = "Accountability & Transparency" # This goes in the header and in the site title
   disclaimer = "**Disclaimer:** Fethullah Gulen Legacy Foundation, Inc. (“FGLF”) is an independent nonprofit 501(c)(3) charitable organization and not affiliated with the Estate of Fethullah Gulen. FGLF makes no claim to any copyright or other intellectual property rights associated with Fethullah Gulen or his Estate."
+  transparency = "**Transparency note:** As of December 2026, all operations of the Fethullah Gulen Legacy Foundation are carried out by its three Board of Directors members, whose profiles are provided above. The Foundation has no separate executive director, paid employees, or additional regular volunteers. All board members serve on a voluntary basis without compensation."
   # PAGES
   [params.homepage]
     # Notice that SEO meta tags (what appears in google search results) can be set
