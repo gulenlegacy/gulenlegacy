@@ -126,7 +126,7 @@ Eğitim ve liderlik geçmişini teknik uzmanlığıyla harmanlayan Ali, görevin
       # selecting the right name for the icon from here https://icons.getbootstrap.com/
 
 [params.footer]
-  # extraDescription1 = "Straight outta Scranton city"
+  extraDescription1 = "501(c)(3) Nonprofit • EIN: 39-4847391"
   # extraDescription2 = "VAT No. 0000000000"
   [params.footer.navigate]
   heading = "Navigasyon"
