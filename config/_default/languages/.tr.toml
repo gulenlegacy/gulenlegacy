@@ -155,7 +155,7 @@ Eğitim ve liderlik geçmişini teknik uzmanlığıyla harmanlayan Ali, görevin
   # pageRef = "pages/faqs"
   # weight = 2
   [[menus.main]]
-  name = "Şeffaflık İndeksi"
+  name = "Şeffaflık İndeksİ"
   url = "https://transparency.gulenlegacy.org?lang=tr"
   weight = 2
   [[menus.main]]
