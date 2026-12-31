@@ -170,10 +170,14 @@ Through programs that emphasize accountability, transparency, and ethical leader
   pageRef = "pages/about"
   weight = 3
   [[menus.main]]
+  name = "Transparency Index"
+  url = "https://transparency.gulenlegacy.org"
+  weight = 4
+  [[menus.main]]
   name = "Documents"
   pageRef = "pages/docs"
-  weight = 4
+  weight = 5
   [[menus.main]]
   name = "Contact Us"
   pageRef = "pages/contacts"
-  weight = 5
+  weight = 6
